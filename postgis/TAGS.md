@@ -1,6 +1,8 @@
 ## Supported Tags for tugboatqa/postgis
 
 * `latest`, `18-3.7`
+* `19-master`
+* `19-3.7`
 * `18-master`
 * `18-3.6`
 * `17-master`
