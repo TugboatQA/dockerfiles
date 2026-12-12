@@ -1,7 +1,7 @@
 ## Supported Tags for tugboatqa/ruby
 
-* `4.1.0-preview1-trixie`, `4.1-rc-trixie`, `4.1.0-preview1`, `4.1-rc`
-* `4.1.0-preview1-bookworm`, `4.1-rc-bookworm`
+* `4.1.0-preview2-trixie`, `4.1-rc-trixie`, `4.1.0-preview2`, `4.1-rc`
+* `4.1.0-preview2-bookworm`, `4.1-rc-bookworm`
 * `4.0.10-trixie`, `4.0-trixie`, `4-trixie`, `trixie`, `4.0.10`, `4.0`, `4`, `latest`
 * `4.0.10-bookworm`, `4.0-bookworm`, `4-bookworm`, `bookworm`
 * `3.4.13-trixie`, `3.4-trixie`, `3-trixie`, `3.4.13`, `3.4`, `3`
