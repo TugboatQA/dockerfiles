@@ -1,6 +1,6 @@
 ## Supported Tags for tugboatqa/python
 
-* `3.16.0a2-trixie`, `3.16-rc-trixie`, `3.16.0a2`, `3.16-rc`
+* `3.16.0a3-trixie`, `3.16-rc-trixie`, `3.16.0a3`, `3.16-rc`
 * `3.15.3-trixie`, `3.15-trixie`, `3-trixie`, `trixie`, `3.15.3`, `3.15`, `3`, `latest`
 * `3.15.3-bookworm`, `3.15-bookworm`, `3-bookworm`, `bookworm`
 * `3.14.11-trixie`, `3.14-trixie`, `3.14.11`, `3.14`
