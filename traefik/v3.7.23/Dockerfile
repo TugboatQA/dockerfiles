@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.29-labs
-FROM --reset=volume,entrypoint traefik:v2.11.66
+FROM --reset=volume,entrypoint traefik:v3.7.23
 
 USER root
 
