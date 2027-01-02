@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.29-labs
-FROM --reset=volume,entrypoint ruby:4.1.0-preview2-trixie
+FROM --reset=volume,entrypoint elasticsearch:8.19.27
 
 USER root
 
@@ -37,11 +37,18 @@ ENV LANG=en_US.UTF-8 \
     LANGUAGE=en_US:en \
     LC_ALL=en_US.UTF-8
 
+ENV ES_SETTING_DISCOVERY_TYPE=single-node \
+    ES_SETTING_XPACK_SECURITY_ENABLED=false \
+    ES_SETTING_XPACK_SECURITY_ENROLLMENT_ENABLED=false\
+    ES_SETTING_NETWORK_HOST=0.0.0.0
+
+HEALTHCHECK CMD /bin/nc -z 127.0.0.1 9200
 
 RUN apt-get clean && \
     rm -rf /var/lib/apt/lists/* /tmp/* /var/tmp/*
 
-
+RUN mkdir -p /etc/service/elasticsearch
+COPY run /etc/service/elasticsearch/run
 
 STOPSIGNAL SIGTERM
 

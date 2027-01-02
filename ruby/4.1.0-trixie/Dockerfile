@@ -1,5 +1,5 @@
 # syntax=docker/dockerfile:1.29-labs
-FROM --reset=volume,entrypoint ruby:4.1.0-preview2-bookworm
+FROM --reset=volume,entrypoint ruby:4.1.0-trixie
 
 USER root
 
